@@ -1,0 +1,5 @@
+.venv/
+.ruff_cache/
+.codex
+uv.lock
+Makefile

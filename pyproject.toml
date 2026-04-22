@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "SlurmTUI"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["textual>=8.0"]
+
+[project.scripts]
+slurmtop = "slurmtui.slurmtop:main"
+slurminfo = "slurmtui.slurminfo:main"
