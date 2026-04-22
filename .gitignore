@@ -3,3 +3,4 @@
 .codex
 uv.lock
 Makefile
+/**/__pycache__/
